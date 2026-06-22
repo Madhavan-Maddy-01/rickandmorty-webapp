@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 // ── Styles ───────────────────────────────────────────────────────────────────
 const css = `
@@ -553,6 +554,9 @@ export default function App() {
 
       {/* Modal */}
       <Modal character={selected} onClose={() => setSelected(null)} />
+      
+      {/* Vercel Analytics */}
+      <Analytics />
     </>
   );
 }
